@@ -4,6 +4,8 @@ I'm a self-taught software developer from Bishkek, Kyrgyzstan. I build tools for
 
 I like starting with a small discrepancy. Two builds of a thumbnail tool agree on an 11-pixel image. Give them 9 pixels and one returns 6 while the other returns 7. [Here's where the extra pixel comes from.](https://github.com/Imranqsl212/ReverseMaxxing#where-did-the-extra-pixel-come-from)
 
+[Portfolio](https://imranqsl212.github.io/cvv/en.html) · [Резюме на русском](https://imranqsl212.github.io/cvv/) · [GoPark ride demo](https://imranqsl212.github.io/GoPark-Project-Frontend/) · [Econlyx lessons](https://imranqsl212.github.io/kazyna/)
+
 ## Selected work
 
 | Project | A question you can explore |
