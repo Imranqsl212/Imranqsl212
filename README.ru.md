@@ -1,12 +1,16 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/bishkek.png" alt="Imran · Разработчик из Бишкека, Кыргызстан" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/bishkek.png" alt="Imran · Разработчик и багхантер из Бишкека, Кыргызстан" width="100%"></p>
 
 <p align="center">
   <a href="https://imranqsl212.github.io/cvv/"><img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/link-resume.png" alt="Резюме" width="85"></a> <a href="https://github.com/official-stockfish/Stockfish/pull/7526"><img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/link-contribution.png" alt="Stockfish PR" width="97"></a> <a href="https://github.com/Imranqsl212/Imranqsl212/blob/main/README.md"><img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/link-en.png" alt="English" width="82"></a>
 </p>
 
-Я **Imran**, разработчик-самоучка из Бишкека. Делаю инструменты для анализа логов и сравнения сборок. В исследованиях разбираю вопрос, который часто возникает при отладке. **Как две программы могут пройти один и тот же тест, а потом дать разные ответы?**
+Я **Imran**, разработчик-самоучка из Бишкека. Занимаюсь **кибербезопасностью** и пишу инструменты для расследования инцидентов и сравнения сборок. Среди моих находок в **багхантинге** — уязвимости в банковских сервисах.
 
-В Codify я помогал **более чем 100 студентам** из шести групп. Говорю на кыргызском, русском и английском. **Рассматриваю стажировки и вакансии младшего разработчика.**
+На CTF-соревнованиях я выступаю под ником [**Imranqsl212**](https://ctftime.org/user/260994) за команду [**B4 · Bishkek Bureau of Binary Bandits**](https://ctftime.org/team/431075). В сезоне 2026 мы вошли в [**мировой топ-20 CTFtime**](https://ctftime.org/stats/2026/KG).
+
+<p align="center"><a href="https://ctftime.org/stats/2026/KG"><img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/b4-2026-ru.png" alt="B4 на CTFtime в сезоне 2026 · 17-е место в мире и 1-е в Кыргызстане" width="100%"></a></p>
+
+B4 победила на [OmniCTF Quals](https://ctftime.org/event/3104) и [Securinets CTF Quals](https://ctftime.org/event/3364/), а на [TJCTF](https://ctftime.org/event/3195) заняла **2-е место среди 947 команд**.
 
 ## <img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/skills.png" alt="" width="29"> Языки и инструменты
 
@@ -51,6 +55,8 @@
 
 ## <img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/research.png" alt="" width="29"> Исследования и данные
 
+**Как две программы могут пройти один и тот же тест, а потом дать разные ответы?**
+
 **[Что может пропустить тест](https://github.com/Imranqsl212/AiResearch/blob/main/paper/caller_study/output/Intent/README.md)** · В исследовании на 30 библиотеках Python перестановка двух строк с вероятностями изменила выбор модели 271 раз. В **191 случае** оба файла прошли один и тот же тест, но на других входных данных дали разные результаты.
 
 **[Десять минут в Стэнфорде](https://github.com/Imranqsl212/ten-minute-stanford/)** · Вместе с Алишером Сабитовым мы смоделировали **283 079** возможных переходов между занятиями. При скорости около 4,8 км/ч за десять минут можно пройти 84,4% маршрутов. [Карта](https://imranqsl212.github.io/ten-minute-stanford/) · [Алгоритм поиска пути](https://github.com/Imranqsl212/ten-minute-stanford/blob/main/src/ten_minute_stanford/osm.py#L372-L391)
@@ -80,8 +86,10 @@
 
 ## <img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/experience.png" alt="" width="29"> Опыт и образование
 
-- **Наставничество** · В Codify я помогал студентам разбирать ошибки в первых проектах и объяснять свои технические решения.
+- **Наставничество** · В Codify я был наставником **более 100 студентов** из шести групп. Помогал им разбирать ошибки в первых проектах и объяснять свои технические решения.
 - **Коммерческие проекты** · Делал платёжные интеграции, Telegram-ботов и системы отчётности. В проекте Sensei Smart Glasses работал с распознаванием текста и голосовыми подсказками для незрячих и слабовидящих людей.
 - **Образование** · Окончил Georgetown Pre-College Cybersecurity Program. Получил приглашение на Stanford Computer Science Program с грантом 90%.
+
+Говорю на кыргызском, русском и английском. **Рассматриваю стажировки и вакансии младшего разработчика.**
 
 [Резюме на русском](https://imranqsl212.github.io/cvv/) · [English résumé](https://imranqsl212.github.io/cvv/en.html)

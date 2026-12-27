@@ -1,12 +1,16 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/bishkek.png" alt="Imran · Software engineer in Bishkek, Kyrgyzstan" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/bishkek.png" alt="Imran · Software engineer and bug hunter in Bishkek, Kyrgyzstan" width="100%"></p>
 
 <p align="center">
   <a href="https://imranqsl212.github.io/cvv/en.html"><img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/link-portfolio.png" alt="Portfolio" width="92"></a> <a href="https://github.com/official-stockfish/Stockfish/pull/7526"><img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/link-contribution.png" alt="Stockfish PR" width="97"></a> <a href="https://github.com/Imranqsl212/Imranqsl212/blob/main/README.ru.md"><img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/link-ru.png" alt="По-русски" width="98"></a>
 </p>
 
-I’m **Imran**, a self-taught developer from Bishkek. I build tools that help people trace incidents through logs and compare software builds. My research explores a question I run into when debugging. **How can two programs pass the same test and still give different answers?**
+I’m **Imran**, a self-taught developer from Bishkek. I work in **cybersecurity** and build tools for investigating incidents and comparing software builds. As a **bug hunter**, I’ve found vulnerabilities in banking services.
 
-I’ve mentored **100+ students** at Codify. I speak Kyrgyz, Russian and English, and I’m open to **internships and junior engineering roles**.
+I compete in Capture the Flag (CTF) events as [**Imranqsl212**](https://ctftime.org/user/260994) with [**B4 · Bishkek Bureau of Binary Bandits**](https://ctftime.org/team/431075). In 2026, our team reached the [**global top 20 on CTFtime**](https://ctftime.org/stats/2026/KG).
+
+<p align="center"><a href="https://ctftime.org/stats/2026/KG"><img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/b4-2026.png" alt="B4 on CTFtime in 2026 · 17th worldwide and 1st in Kyrgyzstan" width="100%"></a></p>
+
+B4 won [OmniCTF Quals](https://ctftime.org/event/3104) and [Securinets CTF Quals](https://ctftime.org/event/3364/), and placed [second out of 947 teams at TJCTF](https://ctftime.org/event/3195).
 
 ## <img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/skills.png" alt="" width="29"> Languages and tools
 
@@ -51,6 +55,8 @@ Pick a logo to see how I use that technology in a project.
 
 ## <img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/research.png" alt="" width="29"> Research and data
 
+**How can two programs pass the same test and still give different answers?**
+
 **[What a passing test can miss](https://github.com/Imranqsl212/AiResearch/blob/main/paper/caller_study/revision/intent/article.md)** · In a study covering 30 Python libraries, swapping two rows of probabilities changed the model’s choice in 271 cases. In **191** of those cases, both files passed the same test and disagreed on other inputs.
 
 **[The Ten-Minute Stanford](https://github.com/Imranqsl212/ten-minute-stanford/)** · Alisher Sabitov and I modeled **283,079** possible transitions between classes. At a walking speed of 3 mph, 84.4% of those trips take ten minutes or less. [Explore the map](https://imranqsl212.github.io/ten-minute-stanford/) · [Read the shortest-path algorithm](https://github.com/Imranqsl212/ten-minute-stanford/blob/main/src/ten_minute_stanford/osm.py#L372-L391)
@@ -80,8 +86,10 @@ I also published [rando-wisdom](https://pypi.org/project/rando-wisdom/), a small
 
 ## <img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/experience.png" alt="" width="29"> Beyond the repositories
 
-- **Teaching** · At Codify I worked with six groups of students, helping them debug their first projects and explain their design decisions.
+- **Teaching** · At Codify I mentored **100+ students** across six groups, helping them debug their first projects and explain their design decisions.
 - **Client work** · I’ve built payment integrations, Telegram bots and reporting tools. On Sensei Smart Glasses, I worked with text recognition and voice assistance for blind and low-vision users.
 - **Education** · I completed the Georgetown Pre-College Cybersecurity Program and was admitted to the Stanford Computer Science Program with a 90% grant.
+
+I speak Kyrgyz, Russian and English. I’m open to **internships and junior engineering roles**.
 
 [English résumé](https://imranqsl212.github.io/cvv/en.html) · [Резюме на русском](https://imranqsl212.github.io/cvv/)
