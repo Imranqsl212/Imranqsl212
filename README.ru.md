@@ -32,6 +32,8 @@ B4 победила на [OmniCTF Quals](https://ctftime.org/event/3104) и [Sec
 | [python/typeshed](https://github.com/python/typeshed) | 5,170 | [#17530](https://github.com/python/typeshed/pull/17530) Учёл ключ книги в типе результата DefinedNameList.by_sheet(). |
 | [ReactiveX/RxPY](https://github.com/ReactiveX/RxPY) | 5,016 | [#937](https://github.com/ReactiveX/RxPY/pull/937) Добавил повторную проверку условия while_do при каждой подписке. |
 
+**Stockfish** · Сопровождающие включили моё исправление LTO для MSYS2 в основную ветку и добавили меня в [AUTHORS](https://github.com/official-stockfish/Stockfish/blob/master/AUTHORS). [PR #7530](https://github.com/official-stockfish/Stockfish/pull/7530) закрыт после переноса изменения в [коммит d0fe93d](https://github.com/official-stockfish/Stockfish/commit/d0fe93d0c82f4ad12e26c02c275633c9fb9ac212).
+
 **Открытые PR**
 
 <details>
@@ -67,7 +69,6 @@ B4 победила на [OmniCTF Quals](https://ctftime.org/event/3104) и [Sec
 - [mobxjs/mobx](https://github.com/mobxjs/mobx) [#4840](https://github.com/mobxjs/mobx/pull/4840) fix(mobx): avoid mutating options passed to when with an effect
 - [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) [#7526](https://github.com/official-stockfish/Stockfish/pull/7526) Count the root position for go perft 0
 - [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) [#7528](https://github.com/official-stockfish/Stockfish/pull/7528) Open bench position files with non-ASCII names on Windows
-- [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) [#7530](https://github.com/official-stockfish/Stockfish/pull/7530) Let GCC choose LTO parallelism for balanced builds on MSYS2
 - [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) [#28031](https://github.com/ultralytics/ultralytics/pull/28031) Preserve alpha for four-channel AVIF and HEIF prediction
 - [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) [#28032](https://github.com/ultralytics/ultralytics/pull/28032) Honor class filter changes in persistent Ultralytics tracking
 - [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) [#28033](https://github.com/ultralytics/ultralytics/pull/28033) Skip directories named like videos in prediction sources
