@@ -14,113 +14,112 @@ B4 победила на [OmniCTF Quals](https://ctftime.org/event/3104) и [Sec
 
 ## <img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/code.png" alt="" width="29"> Вклад в открытые проекты
 
-Команды **7 проектов** приняли **9 моих PR**. Всего я отправил **43 PR в 33 сторонних проекта**.
+Сопровождающие приняли **15 моих PR** в **13 сторонних проектах**.
 
 | Проект | Звёзды | Принятые изменения |
 |---|---:|---|
-| [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) | 64,6 тыс. | [#28025](https://github.com/ultralytics/ultralytics/pull/28025) Исправил сохранение двухканальных фрагментов изображений в JPEG.<br>[#28034](https://github.com/ultralytics/ultralytics/pull/28034) Сохранил порядок каналов при обработке мультиспектральных данных и исключил папки с расширениями видео. |
-| [Marked](https://github.com/markedjs/marked) | 37,4 тыс. | [#4580](https://github.com/markedjs/marked/pull/4580) Добавил проверку HTTP-ошибок в пример с асинхронным `walkTokens`.<br>[#4583](https://github.com/markedjs/marked/pull/4583) Исправил сброс постоянной ссылки при возврате к настройкам демо по умолчанию. |
-| [Pipenv](https://github.com/pypa/pipenv) | 25,0 тыс. | [#7082](https://github.com/pypa/pipenv/pull/7082) Сохранил текстовые коды эмодзи без изменений при запуске скриптов. |
-| [Horizon](https://github.com/Thysrael/Horizon) | 22,4 тыс. | [#432](https://github.com/Thysrael/Horizon/pull/432) Убрал строку с источником Google News из архивных сводок. |
-| [Inquirer.js](https://github.com/SBoudrias/Inquirer.js) | 21,7 тыс. | [#2636](https://github.com/SBoudrias/Inquirer.js/pull/2636) Научил запросы подтверждения распознавать один и тот же ответ в разных формах Unicode. |
-| [jc](https://github.com/kellyjonbrazil/jc) | 8,7 тыс. | [#1076](https://github.com/kellyjonbrazil/jc/pull/1076) Добавил разбор дат в выводе `ls -lT` на macOS, когда день указан перед месяцем. |
-| [magic_enum](https://github.com/Neargye/magic_enum) | 6,3 тыс. | [#500](https://github.com/Neargye/magic_enum/pull/500) Добавил вызов `swap` без указания пространства имён для массивов неперемещаемых элементов. |
+| [sveltejs/svelte](https://github.com/sveltejs/svelte) | 90,572 | [#20084](https://github.com/sveltejs/svelte/pull/20084) Исправил обновление bind:paused при очистке медиаэлемента. |
+| [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | 67,927 | [#12801](https://github.com/chartjs/Chart.js/pull/12801) Сохранил смещения столбцов при пропуске меток обратной оси времени. |
+| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | 64,651 | [#28025](https://github.com/ultralytics/ultralytics/pull/28025) Исправил сохранение двухканальных фрагментов изображений в JPEG.<br>[#28034](https://github.com/ultralytics/ultralytics/pull/28034) Сохранил порядок каналов при обработке мультиспектральных данных и исключил папки с расширениями видео. |
+| [markedjs/marked](https://github.com/markedjs/marked) | 37,390 | [#4580](https://github.com/markedjs/marked/pull/4580) Добавил проверку HTTP-ошибок в пример с асинхронным walkTokens.<br>[#4583](https://github.com/markedjs/marked/pull/4583) Исправил сброс постоянной ссылки при возврате к настройкам демо. |
+| [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) | 36,851 | [#14781](https://github.com/seaweedfs/seaweedfs/pull/14781) Исправил переход между днями журнала по UTC при переводе часов. |
+| [pypa/pipenv](https://github.com/pypa/pipenv) | 25,014 | [#7082](https://github.com/pypa/pipenv/pull/7082) Сохранил текстовые коды эмодзи при запуске скриптов. |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 24,442 | [#432](https://github.com/Thysrael/Horizon/pull/432) Убрал строку с источником Google News из архивных сводок. |
+| [SBoudrias/Inquirer.js](https://github.com/SBoudrias/Inquirer.js) | 21,651 | [#2636](https://github.com/SBoudrias/Inquirer.js/pull/2636) Научил запросы подтверждения распознавать эквивалентные формы Unicode. |
+| [amir20/dozzle](https://github.com/amir20/dozzle) | 15,273 | [#5994](https://github.com/amir20/dozzle/pull/5994) Добавил озвучивание значения ползунка «без задержки». |
+| [kellyjonbrazil/jc](https://github.com/kellyjonbrazil/jc) | 8,726 | [#1076](https://github.com/kellyjonbrazil/jc/pull/1076) Добавил разбор дат macOS ls -lT с днём в начале. |
+| [Neargye/magic_enum](https://github.com/Neargye/magic_enum) | 6,270 | [#500](https://github.com/Neargye/magic_enum/pull/500) Добавил вызов swap для массивов неперемещаемых элементов. |
+| [python/typeshed](https://github.com/python/typeshed) | 5,170 | [#17530](https://github.com/python/typeshed/pull/17530) Учёл ключ книги в типе результата DefinedNameList.by_sheet(). |
+| [ReactiveX/RxPY](https://github.com/ReactiveX/RxPY) | 5,016 | [#937](https://github.com/ReactiveX/RxPY/pull/937) Добавил повторную проверку условия while_do при каждой подписке. |
 
-**Открытые PR** · В [Microsoft PowerToys](https://github.com/microsoft/PowerToys/pull/53178) я предложил добавить в Quick Accent кыргызские буквы **ң, ө и ү**, чтобы их можно было вводить без смены раскладки. Ещё у меня открыты PR в [Stockfish](https://github.com/official-stockfish/Stockfish/pull/7526), [Telegram для Android](https://github.com/TelegramMessenger/Telegram-Android/pull/2385), [Bootstrap](https://github.com/twbs/bootstrap/pull/43825), [Axios](https://github.com/axios/axios/pull/11658) и [Svelte](https://github.com/sveltejs/svelte/pull/20084).
+**Открытые PR**
 
 <details>
-<summary><strong>28 открытых PR в 24 проектах</strong></summary>
+<summary>Открытые запросы</summary>
 
-| Проект | Предложенное изменение |
-|---|---|
-| [Bootstrap](https://github.com/twbs/bootstrap) | [#43825](https://github.com/twbs/bootstrap/pull/43825) Уточнить в документации классы и контрольные точки для раскрытия панели навигации. |
-| [Microsoft PowerToys](https://github.com/microsoft/PowerToys) | [#53178](https://github.com/microsoft/PowerToys/pull/53178) Добавить в Quick Accent ввод кыргызских букв **ң, ө, ү** без смены раскладки. |
-| [Axios](https://github.com/axios/axios) | [#11658](https://github.com/axios/axios/pull/11658) Устранить зависимость теста заголовка `Link` от локального формата даты. |
-| [Svelte](https://github.com/sveltejs/svelte) | [#20084](https://github.com/sveltejs/svelte/pull/20084) Обновлять `bind:paused` при очистке медиаэлемента. |
-| [Chart.js](https://github.com/chartjs/Chart.js) | [#12801](https://github.com/chartjs/Chart.js/pull/12801) Сохранить смещения столбцов при автоматическом пропуске меток на обратной оси времени. |
-| [SolidJS](https://github.com/solidjs/solid) | [#5717](https://github.com/solidjs/solid/pull/5717) Учитывать изменения объекта стилей при первом обновлении после гидратации. |
-| [SeaweedFS](https://github.com/seaweedfs/seaweedfs) | [#14781](https://github.com/seaweedfs/seaweedfs/pull/14781) Корректно переходить к следующему дню журнала по UTC при переводе часов. |
-| [Telegram for Android](https://github.com/TelegramMessenger/Telegram-Android) | [#2385](https://github.com/TelegramMessenger/Telegram-Android/pull/2385) Синхронизировать сроки хранения медиа между контроллерами аккаунтов. |
-| [Rectangle](https://github.com/rxhanson/Rectangle) | [#2030](https://github.com/rxhanson/Rectangle/pull/2030) Перевести на русский подсказки по раскладке окон, их группировке и правам доступа. |
-| [PostCSS](https://github.com/postcss/postcss) | [#2260](https://github.com/postcss/postcss/pull/2260) Исключить повторный обход неизменённых правил после `replaceValues()` и `removeAll()`. |
-| [Rollup](https://github.com/rollup/rollup) | [#6845](https://github.com/rollup/rollup/pull/6845) Исключить перекрытие глобальных имён локальными в коде генерации URL. |
-| [Go Playground Validator](https://github.com/go-playground/validator) | [#1800](https://github.com/go-playground/validator/pull/1800) Добавить сообщения об ошибках валидации на кыргызском языке. |
-| [Stockfish](https://github.com/official-stockfish/Stockfish) | [#7526](https://github.com/official-stockfish/Stockfish/pull/7526) Учитывать корневую позицию в `go perft 0`.<br>[#7527](https://github.com/official-stockfish/Stockfish/pull/7527) Обработать строки из пробелов и пути с символами Unicode в файлах для тестирования.<br>[#7529](https://github.com/official-stockfish/Stockfish/pull/7529) Проверить, что после очистки хеш-таблицы поиск даёт воспроизводимый результат.<br>[#7530](https://github.com/official-stockfish/Stockfish/pull/7530) Позволить GCC выбирать число параллельных задач LTO на MSYS2. |
-| [Dozzle](https://github.com/amir20/dozzle) | [#5994](https://github.com/amir20/dozzle/pull/5994) Передавать значение ползунка «без задержки» программам экранного доступа. |
-| [Pillow](https://github.com/python-pillow/Pillow) | [#11115](https://github.com/python-pillow/Pillow/pull/11115) Добавить поддержку изображений LAB при настройке цвета и контраста. |
-| [AutoGluon](https://github.com/autogluon/autogluon) | [#6169](https://github.com/autogluon/autogluon/pull/6169) Учитывать процентильные ранги при ограничении числа признаков для группировки. |
-| [SQLite.swift](https://github.com/jberkel/SQLite.swift) | [#1403](https://github.com/jberkel/SQLite.swift/pull/1403) Добавить поддержку составных ключей при разрешении конфликтов в `upsert`. |
-| [Cloudflare vinext](https://github.com/cloudflare/vinext) | [#5572](https://github.com/cloudflare/vinext/pull/5572) Выполнять встроенные скрипты, разбитые на несколько дочерних узлов JSX. |
-| [Valibot](https://github.com/open-circle/valibot) | [#1906](https://github.com/open-circle/valibot/pull/1906) Загружать все локали через CommonJS.<br>[#1907](https://github.com/open-circle/valibot/pull/1907) Добавить сообщения об ошибках валидации на кыргызском языке. |
-| [Clack](https://github.com/bombshell-dev/clack) | [#680](https://github.com/bombshell-dev/clack/pull/680) Выделять точное начальное значение в `selectKey`. |
-| [goja](https://github.com/dop251/goja) | [#959](https://github.com/dop251/goja/pull/959) Реализовать `Array.fromAsync` для итерируемых и массивоподобных объектов. |
-| [hapi](https://github.com/tiann/hapi) | [#3182](https://github.com/tiann/hapi/pull/3182) Объявить типы Node и Bun, используемые в `@hapi/protocol`. |
-| [Python typeshed](https://github.com/python/typeshed) | [#17530](https://github.com/python/typeshed/pull/17530) Учесть ключ книги в типе результата `DefinedNameList.by_sheet()` из openpyxl. |
-| [RxPY](https://github.com/ReactiveX/RxPY) | [#937](https://github.com/ReactiveX/RxPY/pull/937) Повторно проверять условие `while_do` при каждой подписке. |
+- [autogluon/autogluon](https://github.com/autogluon/autogluon) [#6169](https://github.com/autogluon/autogluon/pull/6169) [features] Count percentile ranks toward GroupByFeatureGenerator.max_features
+- [axios/axios](https://github.com/axios/axios) [#11658](https://github.com/axios/axios/pull/11658) test(browser): make the Date Link header fixture independent of locale
+- [bombshell-dev/clack](https://github.com/bombshell-dev/clack) [#680](https://github.com/bombshell-dev/clack/pull/680) fix(core): highlight the exact initial value in selectKey
+- [cloudflare/vinext](https://github.com/cloudflare/vinext) [#5572](https://github.com/cloudflare/vinext/pull/5572) fix(script): run inline scripts split across JSX children
+- [dop251/goja](https://github.com/dop251/goja) [#959](https://github.com/dop251/goja/pull/959) Implement Array.fromAsync for async iterables, sync iterables and array-like objects
+- [go-playground/validator](https://github.com/go-playground/validator) [#1800](https://github.com/go-playground/validator/pull/1800) translations(ky): add Kyrgyz validation messages
+- [jberkel/SQLite.swift](https://github.com/jberkel/SQLite.swift) [#1403](https://github.com/jberkel/SQLite.swift/pull/1403) Support composite conflict targets in upsert
+- [microsoft/PowerToys](https://github.com/microsoft/PowerToys) [#53178](https://github.com/microsoft/PowerToys/pull/53178) [Quick Accent] Add Kyrgyz Cyrillic support
+- [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) [#7527](https://github.com/official-stockfish/Stockfish/pull/7527) Handle whitespace-only lines and Unicode paths in custom bench files
+- [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) [#7529](https://github.com/official-stockfish/Stockfish/pull/7529) Check that Clear Hash restores a reproducible search
+- [open-circle/valibot](https://github.com/open-circle/valibot) [#1906](https://github.com/open-circle/valibot/pull/1906) fix(i18n): allow loading all languages with CommonJS
+- [open-circle/valibot](https://github.com/open-circle/valibot) [#1907](https://github.com/open-circle/valibot/pull/1907) feat(i18n): add Kyrgyz (ky) validation messages
+- [postcss/postcss](https://github.com/postcss/postcss) [#2260](https://github.com/postcss/postcss/pull/2260) Stop revisiting unchanged rules after replaceValues() and removeAll()
+- [python-pillow/Pillow](https://github.com/python-pillow/Pillow) [#11115](https://github.com/python-pillow/Pillow/pull/11115) Support LAB images in ImageEnhance.Color and ImageEnhance.Contrast
+- [rollup/rollup](https://github.com/rollup/rollup) [#6845](https://github.com/rollup/rollup/pull/6845) Prevent local bindings from shadowing globals in generated asset and module URLs
+- [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) [#2030](https://github.com/rxhanson/Rectangle/pull/2030) Translate Layout Helper, window stacking and new access prompts into Russian
+- [solidjs/solid](https://github.com/solidjs/solid) [#5717](https://github.com/solidjs/solid/pull/5717) fix(web): apply in-place style edits on the first update after hydration
+- [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) [#2385](https://github.com/TelegramMessenger/Telegram-Android/pull/2385) Fix stale media retention settings across account controllers
+- [tiann/hapi](https://github.com/tiann/hapi) [#3182](https://github.com/tiann/hapi/pull/3182) fix(shared): declare the Node and Bun types used by @hapi/protocol
+- [twbs/bootstrap](https://github.com/twbs/bootstrap) [#43825](https://github.com/twbs/bootstrap/pull/43825) Docs: Correct the navbar expansion classes and breakpoints
 
 </details>
 
 <details>
-<summary><strong>6 PR, закрытых без слияния</strong></summary>
+<summary>Закрытые без слияния</summary>
 
-| Проект | Предложенное изменение |
-|---|---|
-| [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) | [#28031](https://github.com/ultralytics/ultralytics/pull/28031) Сохранение альфа-канала при обработке четырёхканальных AVIF и HEIF.<br>[#28032](https://github.com/ultralytics/ultralytics/pull/28032) Обновление фильтра классов при непрерывном отслеживании объектов.<br>[#28033](https://github.com/ultralytics/ultralytics/pull/28033) Исключение папок с расширениями видео. Вошло в [#28034](https://github.com/ultralytics/ultralytics/pull/28034). |
-| [MobX](https://github.com/mobxjs/mobx) | [#4840](https://github.com/mobxjs/mobx/pull/4840) Сохранение исходных параметров при вызове `when` с обработчиком. |
-| [Sentence Transformers](https://github.com/huggingface/sentence-transformers) | [#4791](https://github.com/huggingface/sentence-transformers/pull/4791) Сохранение малых различий между значениями `float16` при расчёте MSE. |
-| [Stockfish](https://github.com/official-stockfish/Stockfish) | [#7528](https://github.com/official-stockfish/Stockfish/pull/7528) Поддержка путей с символами Unicode в Windows. Объединил с [#7527](https://github.com/official-stockfish/Stockfish/pull/7527). |
+- [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers) [#4791](https://github.com/huggingface/sentence-transformers/pull/4791) Preserve small float16 differences in MSE evaluators
+- [mobxjs/mobx](https://github.com/mobxjs/mobx) [#4840](https://github.com/mobxjs/mobx/pull/4840) fix(mobx): avoid mutating options passed to when with an effect
+- [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) [#7526](https://github.com/official-stockfish/Stockfish/pull/7526) Count the root position for go perft 0
+- [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) [#7528](https://github.com/official-stockfish/Stockfish/pull/7528) Open bench position files with non-ASCII names on Windows
+- [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) [#7530](https://github.com/official-stockfish/Stockfish/pull/7530) Let GCC choose LTO parallelism for balanced builds on MSYS2
+- [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) [#28031](https://github.com/ultralytics/ultralytics/pull/28031) Preserve alpha for four-channel AVIF and HEIF prediction
+- [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) [#28032](https://github.com/ultralytics/ultralytics/pull/28032) Honor class filter changes in persistent Ultralytics tracking
+- [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) [#28033](https://github.com/ultralytics/ultralytics/pull/28033) Skip directories named like videos in prediction sources
 
 </details>
 
 <details>
-<summary><strong>38 принятых PR в моём исследовательском проекте AiResearch</strong></summary>
+<summary>Мой исследовательский проект</summary>
 
-В [AiResearch](https://github.com/Imranqsl212/AiResearch) я публикую эксперименты, методики и проверки воспроизводимости.
-
-| PR | Что изменилось |
-|---|---|
-| [#39](https://github.com/Imranqsl212/AiResearch/pull/39) | Рукопись XQ6EU, история проверок и воспроизводимость |
-| [#38](https://github.com/Imranqsl212/AiResearch/pull/38) | Зарегистрированный эксперимент с вызывающим кодом Python и воспроизводимые рукописи |
-| [#37](https://github.com/Imranqsl212/AiResearch/pull/37) | Протокол отбора примеров с GitHub |
-| [#36](https://github.com/Imranqsl212/AiResearch/pull/36) | Протокол представления данных в JSON |
-| [#35](https://github.com/Imranqsl212/AiResearch/pull/35) | Ноябрьский обзор литературы и автоматические проверки |
-| [#34](https://github.com/Imranqsl212/AiResearch/pull/34) | Парное исследование значений по умолчанию в 60 пакетах Python |
-| [#33](https://github.com/Imranqsl212/AiResearch/pull/33) | Исследование релиза по сохранённым ответам |
-| [#32](https://github.com/Imranqsl212/AiResearch/pull/32) | Выбор кода, история запусков и итоговые правки |
-| [#31](https://github.com/Imranqsl212/AiResearch/pull/31) | Исследование истории запусков и воспроизводимый пилот |
-| [#30](https://github.com/Imranqsl212/AiResearch/pull/30) | Повторное исследование по истории запусков |
-| [#29](https://github.com/Imranqsl212/AiResearch/pull/29) | Эксперименты с Python и pandas об изменении верных ответов моделями |
-| [#28](https://github.com/Imranqsl212/AiResearch/pull/28) | Рукопись для подачи и архив за октябрь |
-| [#27](https://github.com/Imranqsl212/AiResearch/pull/27) | Повторная проверка смены условий и выбора примеров во второй группе |
-| [#26](https://github.com/Imranqsl212/AiResearch/pull/26) | Диагностические эксперименты с dateutil и CPython |
-| [#25](https://github.com/Imranqsl212/AiResearch/pull/25) | Обратная связь от проверяющей программы и глубина рассуждений Codex |
-| [#24](https://github.com/Imranqsl212/AiResearch/pull/24) | Какие решения агента об остановке видны после публикации? |
-| [#23](https://github.com/Imranqsl212/AiResearch/pull/23) | Решения агента об остановке и аудит SWE-bench |
-| [#21](https://github.com/Imranqsl212/AiResearch/pull/21) | Повторное исследование направленной обратной связи |
-| [#20](https://github.com/Imranqsl212/AiResearch/pull/20) | Аудит истории обратной связи и исключённых пилотных данных |
-| [#19](https://github.com/Imranqsl212/AiResearch/pull/19) | Вариативность результатов в исключённом пилоте v7 |
-| [#18](https://github.com/Imranqsl212/AiResearch/pull/18) | Расхождения между проверяющими программами в пилоте v7 |
-| [#17](https://github.com/Imranqsl212/AiResearch/pull/17) | Совпадение вердиктов и воспроизводимый подсчёт регрессий |
-| [#16](https://github.com/Imranqsl212/AiResearch/pull/16) | Упрощённая презентация для широкой аудитории |
-| [#15](https://github.com/Imranqsl212/AiResearch/pull/15) | Презентация о ходе исследования |
-| [#14](https://github.com/Imranqsl212/AiResearch/pull/14) | Группы задач, статический анализ и калибровка |
-| [#13](https://github.com/Imranqsl212/AiResearch/pull/13) | Автоматические проверки сохранённых исследований и запуск с нуля |
-| [#12](https://github.com/Imranqsl212/AiResearch/pull/12) | Хронология, иллюстрации и библиография рукописи |
-| [#11](https://github.com/Imranqsl212/AiResearch/pull/11) | Подготовка материалов для передачи и анонимного рецензирования |
-| [#10](https://github.com/Imranqsl212/AiResearch/pull/10) | Исследование расхождений между тестами и результатами бенчмарка |
-| [#9](https://github.com/Imranqsl212/AiResearch/pull/9) | План эксперимента с ошибочными положительными вердиктами |
-| [#8](https://github.com/Imranqsl212/AiResearch/pull/8) | Независимый статический анализ исполняемого кода |
-| [#7](https://github.com/Imranqsl212/AiResearch/pull/7) | Пилотные данные и критерии отбора для исследования исправлений |
-| [#6](https://github.com/Imranqsl212/AiResearch/pull/6) | Собранные результаты и предварительный анализ |
-| [#5](https://github.com/Imranqsl212/AiResearch/pull/5) | Рукопись для рецензирования и переносимые проверки данных |
-| [#4](https://github.com/Imranqsl212/AiResearch/pull/4) | Материалы для подачи и сопроводительное письмо к открытым данным |
-| [#3](https://github.com/Imranqsl212/AiResearch/pull/3) | Интерпретация остановки, скрытия данных в AST и подсказок |
-| [#2](https://github.com/Imranqsl212/AiResearch/pull/2) | Сохранённые эксперименты и сверка репозитория |
-| [#1](https://github.com/Imranqsl212/AiResearch/pull/1) | Подготовка репозитория к исследованию |
+- [#40](https://github.com/Imranqsl212/AiResearch/pull/40) Trace Python default choices to program behavior in an interactive XQ6EU guide
+- [#39](https://github.com/Imranqsl212/AiResearch/pull/39) Add XQ6EU author-review manuscript, audit trail and reproducibility checks
+- [#38](https://github.com/Imranqsl212/AiResearch/pull/38) Publish the registered Python caller experiment, repository evidence and reproducible manuscripts
+- [#37](https://github.com/Imranqsl212/AiResearch/pull/37) Publish the locally fixed GitHub sample protocol during source collec…
+- [#36](https://github.com/Imranqsl212/AiResearch/pull/36) Publish the JSON representation protocol before collecting GitHub tes…
+- [#35](https://github.com/Imranqsl212/AiResearch/pull/35) Preserve the November literature review, scripted checks and research showcase
+- [#34](https://github.com/Imranqsl212/AiResearch/pull/34) Add the paired study of requested defaults across 60 Python packages
+- [#33](https://github.com/Imranqsl212/AiResearch/pull/33) Finalize the release study and manuscript using the recorded responses
+- [#32](https://github.com/Imranqsl212/AiResearch/pull/32) Complete the journal study of code selection, execution histories and delivered edits
+- [#31](https://github.com/Imranqsl212/AiResearch/pull/31) Revise the execution-history study and add reproducible pilot and reviewer artifacts
+- [#30](https://github.com/Imranqsl212/AiResearch/pull/30) Add post-hoc runner-history replication and update paper
+- [#29](https://github.com/Imranqsl212/AiResearch/pull/29) When should a model edit away from a truthful output? Python and pandas experiments
+- [#28](https://github.com/Imranqsl212/AiResearch/pull/28) Present one submission manuscript and retain the October research record
+- [#27](https://github.com/Imranqsl212/AiResearch/pull/27) Replicate contract reversal and example selection in a second hosted cohort
+- [#26](https://github.com/Imranqsl212/AiResearch/pull/26) Publish the dateutil and CPython diagnostic pilots and manuscript Tables 5 and 6
+- [#25](https://github.com/Imranqsl212/AiResearch/pull/25) Publish the checker-feedback study and the Codex reasoning-effort comparison
+- [#24](https://github.com/Imranqsl212/AiResearch/pull/24) Which coding-agent stopping decisions survive publication?
+- [#23](https://github.com/Imranqsl212/AiResearch/pull/23) How Do We Know a Coding Agent Chose to Stop? Manuscript and SWE-bench audit
+- [#21](https://github.com/Imranqsl212/AiResearch/pull/21) Directional feedback replication and review manuscript
+- [#20](https://github.com/Imranqsl212/AiResearch/pull/20) Historical feedback audit, excluded pilot analysis, and author-review manuscript
+- [#19](https://github.com/Imranqsl212/AiResearch/pull/19) Excluded v7 temperature variance pilot and source-bound audit
+- [#18](https://github.com/Imranqsl212/AiResearch/pull/18) Complete excluded v7 pilot coverage and audit checker discordance
+- [#17](https://github.com/Imranqsl212/AiResearch/pull/17) Archive matched-verdict pilot and reproducible regression recounts
+- [#16](https://github.com/Imranqsl212/AiResearch/pull/16) Simplify research presentation for nontechnical audience
+- [#15](https://github.com/Imranqsl212/AiResearch/pull/15) Add lay-audience research update presentation
+- [#14](https://github.com/Imranqsl212/AiResearch/pull/14) Add reproducible family, SAST, and task-calibration analyses
+- [#13](https://github.com/Imranqsl212/AiResearch/pull/13) Add saved-study CI and correct fresh-clone guide
+- [#12](https://github.com/Imranqsl212/AiResearch/pull/12) Clarify manuscript timing, figures, and bibliography
+- [#11](https://github.com/Imranqsl212/AiResearch/pull/11) Prepare GitHub research handoff and fix anonymous review leak
+- [#10](https://github.com/Imranqsl212/AiResearch/pull/10) The Tests Passed. The Benchmark Said No — manuscript hook and study extension
+- [#9](https://github.com/Imranqsl212/AiResearch/pull/9) Add proposed C6 false-PASS experiment and excluded replay scaffold
+- [#8](https://github.com/Imranqsl212/AiResearch/pull/8) Add independent SAST measurement for executable-code attempts
+- [#7](https://github.com/Imranqsl212/AiResearch/pull/7) Integrated security-repair study: excluded pilot and admission evidence
+- [#6](https://github.com/Imranqsl212/AiResearch/pull/6) Organize collected results and preliminary analysis
+- [#5](https://github.com/Imranqsl212/AiResearch/pull/5) Prepare review-only paper and portable saved-data audits
+- [#4](https://github.com/Imranqsl212/AiResearch/pull/4) Update submission handoff and public data cover letter
+- [#3](https://github.com/Imranqsl212/AiResearch/pull/3) Correct manuscript interpretation of stopping, AST redaction, and guidance
+- [#2](https://github.com/Imranqsl212/AiResearch/pull/2) Reconcile research repository and publish saved experiments
+- [#1](https://github.com/Imranqsl212/AiResearch/pull/1) Codex/research readiness 20261004
 
 </details>
 
-*81 публичный PR. Статусы и число звёзд на 28 декабря 2026 года.* [Актуальный список на GitHub](https://github.com/search?q=author%3AImranqsl212+is%3Apr+is%3Apublic&type=pullrequests)
+*Статусы публичных PR проверены на GitHub.*
 
 ## <img src="https://raw.githubusercontent.com/Imranqsl212/Imranqsl212/main/assets/skills.png" alt="" width="29"> Языки и инструменты
 
